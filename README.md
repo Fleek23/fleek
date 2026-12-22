@@ -1,7 +1,5 @@
 # Fleek CloudStream Repository
 
-Build-only repository for CloudStream3 extensions (no source code hosted here).
-
 ## How to Add in CloudStream
 1. Open **CloudStream** → **Settings** → **Extensions** → **Add repository**.
 2. Paste this repository URL:
