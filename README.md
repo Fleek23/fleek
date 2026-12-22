@@ -9,5 +9,5 @@
 3. Install the extensions you want.
 
 ## Included Extensions
-- **myjiotv** (v3) — Fast, lightweight JioTV live TV plugin (`Live`, Hindi/Multi).
-- **myprime** (v1) — Prime Video plugin with TV-code sign-in and automatic device quality detection (`Movie`, `TvSeries`, `Live`, Widevine L1/L3, UHD/HDR).
+- **myjiotv** (v1 beta) — Fast, lightweight JioTV live TV plugin (`Live`, Hindi/Multi).
+- **myprime** (v1 beta) — Prime Video plugin with TV-code sign-in and automatic device quality detection (`Movie`, `TvSeries`, `Live`, Widevine L1/L3, UHD/HDR).
