@@ -1,0 +1,8 @@
+{
+  "name": "Fleek",
+  "description": "CloudStream3 extension repository (myjiotv & myprime)",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Fleek23/fleek/main/plugins.json"
+  ]
+}
