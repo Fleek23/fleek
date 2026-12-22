@@ -2,13 +2,13 @@
   {
     "url": "https://raw.githubusercontent.com/Fleek23/fleek/main/myjiotv.cs3",
     "status": 1,
-    "version": 3,
+    "version": 1,
     "name": "myjiotv",
     "internalName": "myjiotv",
     "authors": [
       "Fleek"
     ],
-    "description": "Fast, lightweight JioTV live TV plugin",
+    "description": "Fast, lightweight JioTV live TV plugin (v1 beta)",
     "repositoryUrl": "https://github.com/Fleek23/fleek",
     "language": "hi",
     "apiVersion": 1,
@@ -16,7 +16,7 @@
       "Live"
     ],
     "fileSize": 98713,
-    "fileHash": "sha256-cf027058305b80ec541ac67c4266a282a98d790fe28082bcbd7bd4eb70dc4185"
+    "fileHash": "sha256-3fd0e8a61a27fb86ac61475a5df31932d91e4b4a0ee1f63187f3c5a3346d35a7"
   },
   {
     "url": "https://raw.githubusercontent.com/Fleek23/fleek/main/myprime.cs3",
@@ -27,7 +27,7 @@
     "authors": [
       "Fleek"
     ],
-    "description": "Prime Video plugin with TV code sign-in and auto device quality (Widevine L1/L3, UHD/HDR)",
+    "description": "Prime Video plugin with TV code sign-in and auto device quality — Widevine L1/L3, UHD/HDR (v1 beta)",
     "repositoryUrl": "https://github.com/Fleek23/fleek",
     "language": "en",
     "apiVersion": 1,
